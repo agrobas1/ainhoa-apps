@@ -260,3 +260,15 @@ textarea.input{padding:12px 16px;min-height:90px;resize:none;line-height:1.35}
 .tag.p{background:var(--accSoft);color:var(--accDeep)}
 .catrow.work{background:var(--soft)}
 #toast{background:var(--ink)}
+
+.chips .delbtn{margin-left:auto;width:46px;min-width:46px;height:46px;border-radius:23px;border:1px solid var(--line);background:#fff;color:var(--muted);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;font-size:13px;font-weight:700;transition:all .15s}
+.chips .delbtn.arm{background:#8A2D1E;border-color:#8A2D1E;color:#fff}
+.chips .delbtn + .okbtn{margin-left:0}
+.chips{gap:6px}
+.chips .chip{min-width:0;padding-left:10px;padding-right:10px}
+.chips .chip.guess,.chips .chip.none{flex:0 1 auto;overflow:hidden}
+.chips .chip .cl{min-width:0;overflow:hidden}
+.chips .chip .cl>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.chips .chip.none{white-space:nowrap;text-overflow:ellipsis}
+.chips .delbtn,.chips .okbtn{width:42px;min-width:42px;height:42px;flex:none}
+.chips .chip svg{flex:none}

@@ -4,7 +4,7 @@
 
   var SB = 'https://cxwgpmnmohlvnzumvneo.supabase.co';
   var KEY = 'sb_publishable_pTFm52fuqLOYSC3QbRs5dQ_fZyNZWPj';
-  var VERSION = '1.4.1';
+  var VERSION = '1.5.0';
   var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Work', 'Other'];
   var CURS = ['QAR', 'AED', 'USD', 'EUR', 'SAR', 'GBP', 'BHD', 'OMR', 'KWD'];
   var RATES = { QAR: 1, AED: 0.99115, USD: 3.64, SAR: 0.970667, BHD: 9.68, OMR: 9.4545, KWD: 11.85, EUR: 4.2, GBP: 4.9 };
@@ -57,7 +57,8 @@
     plus: '<path d="M12 5v14M5 12h14" stroke-linecap="round"/>',
     pin: '<path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
     refresh: '<path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6" stroke-linecap="round" stroke-linejoin="round"/>',
-    x: '<path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>'
+    x: '<path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>',
+    trash: '<path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v5M14 11v5" stroke-linecap="round" stroke-linejoin="round"/>'
   };
   function svg(p, w) { return '<svg viewBox="0 0 24 24" width="' + (w || 22) + '" height="' + (w || 22) + '" fill="none" stroke="currentColor" stroke-width="1.8">' + p + '</svg>'; }
 
@@ -186,6 +187,7 @@
       return '<div class="pend"><div><div class="nm">' + esc(e.merchant || 'Payment') + '</div><div class="sb">' + esc([shortDate(e.date) + (e.source === 'applepay' ? ', ' + timeOf(e.at) : ''), where].filter(Boolean).join(' · ')) + '</div></div>' +
         '<div class="chips"><button class="chip amt" data-act="edit" data-id="' + e.id + '"><b>' + money(e) + '</b>' + (e.currency !== 'QAR' ? '<small>' + fmt(e.qar) + ' QAR</small>' : '') + '</button>' +
         '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small>' + esc(e.category) + '</span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
+        '<button class="delbtn' + (state.armDel === e.id ? ' arm' : '') + '" data-act="del" data-id="' + e.id + '" aria-label="Delete">' + svg(I.trash, 20) + '</button>' +
         '<button class="okbtn" data-act="confirm" data-id="' + e.id + '" aria-label="Confirm"' + (e.category ? '' : ' disabled') + '>' + svg(I.check, 20) + '</button></div></div>';
     }).join('') + '</div>';
     h += '<button class="dashed" data-act="add">' + svg(I.plus, 20) + 'Add extra</button>';
@@ -438,6 +440,16 @@
     pick: function (b) { var e = findExp(b.dataset.id); if (e) pickSheet(e); },
     edit: function (b) { var e = findExp(b.dataset.id); if (e) editSheet(e); },
     confirm: function (b) { var e = findExp(b.dataset.id); if (e && e.category) { b.disabled = true; saveParts(e, e.date, e.merchant, e.currency, [{ category: e.category, amount: num(e.amount) }]); } },
+    del: function (b) {
+      var id = b.dataset.id;
+      if (state.armDel !== id) {
+        state.armDel = id; render(); toast('Tap again to delete');
+        clearTimeout(actions._delT); actions._delT = setTimeout(function () { if (state.armDel === id) { state.armDel = null; render(); } }, 3000);
+        return;
+      }
+      state.armDel = null; b.disabled = true;
+      rpc('delete_expense', { p_id: id }).then(function () { toast('Deleted'); refresh(); }, function (e) { fail(e); render(); });
+    },
     day: function (b) { state.selDay = b.dataset.d; render(); daySheet(b.dataset.d); },
     cat: function (b) {
       var src = b.dataset.scope === 'year' ? cache.year : cache.month, c = b.dataset.c;
