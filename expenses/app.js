@@ -4,8 +4,10 @@
 
   var SB = 'https://cxwgpmnmohlvnzumvneo.supabase.co';
   var KEY = 'sb_publishable_pTFm52fuqLOYSC3QbRs5dQ_fZyNZWPj';
-  var VERSION = '1.5.0';
+  var VERSION = '1.6.0';
   var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Work', 'Other'];
+  var EMO = { 'Food out': '🍽️', 'Supermarket': '🛒', 'Coffee': '☕', 'Drinks': '🍹', 'Tobacco': '🚬', 'Shopping': '🛍️', 'Beauty': '💅', 'Workout': '🏋️', 'Health': '💊', 'Car': '🚗', 'Taxi': '🚕', 'Rent': '🏠', 'Phone': '📱', 'Laundry': '🧺', 'Work': '💼', 'Other': '📦' };
+  function cl(c) { return c ? (EMO[c] ? EMO[c] + ' ' : '') + c : c; }
   var CURS = ['QAR', 'AED', 'USD', 'EUR', 'SAR', 'GBP', 'BHD', 'OMR', 'KWD'];
   var RATES = { QAR: 1, AED: 0.99115, USD: 3.64, SAR: 0.970667, BHD: 9.68, OMR: 9.4545, KWD: 11.85, EUR: 4.2, GBP: 4.9 };
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -157,13 +159,13 @@
     var max = Math.max.apply(null, rows.map(function (r) { return r.v; })), pers = sum(list.filter(personal));
     return '<div class="card clip">' + rows.map(function (r) {
       var pct = r.c === 'Work' || !pers ? '' : ' <span class="muted small">' + Math.round(r.v / pers * 100) + '%</span>';
-      return '<button class="catrow' + (r.c === 'Work' ? ' work' : '') + '" data-act="cat" data-c="' + esc(r.c) + '" data-scope="' + scope + '"><span>' + esc(r.c) + (r.c === 'Work' ? '<span class="tag">not in total</span>' : '') + pct + '</span><span class="amt">' + fmt(r.v) + '</span>' +
+      return '<button class="catrow' + (r.c === 'Work' ? ' work' : '') + '" data-act="cat" data-c="' + esc(r.c) + '" data-scope="' + scope + '"><span>' + esc(cl(r.c)) + (r.c === 'Work' ? '<span class="tag">not in total</span>' : '') + pct + '</span><span class="amt">' + fmt(r.v) + '</span>' +
         '<div class="bar"><div style="width:' + (max ? r.v / max * 100 : 0) + '%"></div></div></button>';
     }).join('') + '</div>';
   }
   function expRow(e) {
     var tags = (e.status === 'pending' ? '<span class="tag p">pending</span>' : '') + (e.category === 'Work' ? '<span class="tag">work</span>' : '');
-    var sub = [e.status === 'pending' ? (e.category ? e.category + '?' : 'No category') : e.category, e.place && e.place !== e.merchant ? e.place : '', e.currency !== 'QAR' ? money(e) : ''].filter(Boolean).join(' · ');
+    var sub = [e.status === 'pending' ? (e.category ? cl(e.category) + '?' : 'No category') : cl(e.category), e.place && e.place !== e.merchant ? e.place : '', e.currency !== 'QAR' ? money(e) : ''].filter(Boolean).join(' · ');
     return '<button class="item" data-act="edit" data-id="' + e.id + '"><span class="grow"><span class="nm">' + esc(e.merchant || e.category || 'Expense') + tags + '</span><span class="sb">' + esc(sub) + '</span></span><b>' + fmt(e.qar) + '</b></button>';
   }
   function findExp(id) {
@@ -186,7 +188,7 @@
       var where = [e.place && e.place !== e.merchant ? e.place : '', e.address].filter(Boolean).join(' · ');
       return '<div class="pend"><div><div class="nm">' + esc(e.merchant || 'Payment') + '</div><div class="sb">' + esc([shortDate(e.date) + (e.source === 'applepay' ? ', ' + timeOf(e.at) : ''), where].filter(Boolean).join(' · ')) + '</div></div>' +
         '<div class="chips"><button class="chip amt" data-act="edit" data-id="' + e.id + '"><b>' + money(e) + '</b>' + (e.currency !== 'QAR' ? '<small>' + fmt(e.qar) + ' QAR</small>' : '') + '</button>' +
-        '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small>' + esc(e.category) + '</span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
+        '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small>' + esc(cl(e.category)) + '</span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
         '<button class="delbtn' + (state.armDel === e.id ? ' arm' : '') + '" data-act="del" data-id="' + e.id + '" aria-label="Delete">' + svg(I.trash, 20) + '</button>' +
         '<button class="okbtn" data-act="confirm" data-id="' + e.id + '" aria-label="Confirm"' + (e.category ? '' : ' disabled') + '>' + svg(I.check, 20) + '</button></div></div>';
     }).join('') + '</div>';
@@ -282,7 +284,7 @@
 
   // ---------- sheets ----------
   function catPills(sel) {
-    return '<div class="pills">' + CATS.map(function (c) { return '<button class="pill' + (c === sel ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(c) + '</button>'; }).join('') + '</div>';
+    return '<div class="pills">' + CATS.map(function (c) { return '<button class="pill' + (c === sel ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(cl(c)) + '</button>'; }).join('') + '</div>';
   }
   function wirePills(el, onPick) {
     el.querySelectorAll('.pills .pill').forEach(function (b) {
@@ -329,7 +331,7 @@
         var rest = restVal();
         h += '<div class="field"><label>Split · the last line is calculated for you</label>' + parts.map(function (p, i) {
           var last = i === parts.length - 1;
-          return '<div class="part"><select class="sel" data-pc="' + i + '"><option value="">Category…</option>' + CATS.map(function (c) { return '<option' + (c === p.c ? ' selected' : '') + '>' + esc(c) + '</option>'; }).join('') + '</select>' +
+          return '<div class="part"><select class="sel" data-pc="' + i + '"><option value="">Category…</option>' + CATS.map(function (c) { return '<option value="' + esc(c) + '"' + (c === p.c ? ' selected' : '') + '>' + esc(cl(c)) + '</option>'; }).join('') + '</select>' +
             (last ? '<div class="rest' + (rest <= 0 ? ' bad' : '') + '" data-rest>' + fmt(rest) + '<small>rest</small></div>' : '<input class="amtin" data-pa="' + i + '" inputmode="decimal" placeholder="0.00" value="' + esc(p.a) + '">') +
             (parts.length > 2 ? '<button class="xbtn" data-rm="' + i + '" aria-label="Remove">' + svg(I.x, 18) + '</button>' : '') + '</div>';
         }).join('') + '</div><button class="linkbtn" data-addpart>' + svg(I.plus, 18) + 'Add another category</button>';
@@ -390,7 +392,7 @@
 
   function saveParts(e, date, merchant, cur, parts) {
     rpc('save_expense', { p_id: e.id, p_date: date, p_merchant: merchant || null, p_currency: cur, p_parts: parts })
-      .then(function () { closeModal(); toast(parts.length > 1 ? 'Split into ' + parts.length : 'Saved · ' + parts[0].category); refresh(); },
+      .then(function () { closeModal(); toast(parts.length > 1 ? 'Split into ' + parts.length : 'Saved · ' + cl(parts[0].category)); refresh(); },
         function (err) { fail(err); var b = document.querySelector('#modal-root [data-save], #modal-root [data-ok]'); if (b) b.disabled = false; });
   }
 
@@ -410,7 +412,7 @@
           if (!(a > 0)) { err.textContent = 'Enter the amount.'; return; }
           this.disabled = true;
           rpc('add_manual', { p_date: el.querySelector('[data-date]').value || d0, p_category: cat, p_amount: a, p_currency: el.querySelector('[data-cur]').value, p_note: el.querySelector('[data-note]').value || null })
-            .then(function () { closeModal(); toast('Added · ' + cat); refresh(); }, function (er) { fail(er); el.querySelector('[data-ok]').disabled = false; });
+            .then(function () { closeModal(); toast('Added · ' + cl(cat)); refresh(); }, function (er) { fail(er); el.querySelector('[data-ok]').disabled = false; });
         };
       });
   }
@@ -454,7 +456,7 @@
     cat: function (b) {
       var src = b.dataset.scope === 'year' ? cache.year : cache.month, c = b.dataset.c;
       var list = (src || []).filter(function (e) { return e.status === 'done' && (e.category || 'Other') === c; }).sort(function (a, z) { return a.date < z.date ? 1 : -1; });
-      listSheet(c, '<b style="color:var(--ink)">' + fmt(sum(list)) + ' QAR</b> · ' + (b.dataset.scope === 'year' ? state.year : MONTHS[state.m] + ' ' + state.y), list);
+      listSheet(cl(c), '<b style="color:var(--ink)">' + fmt(sum(list)) + ' QAR</b> · ' + (b.dataset.scope === 'year' ? state.year : MONTHS[state.m] + ' ' + state.y), list);
     },
     copy: function (b) { (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.v) : Promise.reject()).then(function () { toast('Copied'); }, function () { toast('Could not copy'); }); },
     setkey: function () {
