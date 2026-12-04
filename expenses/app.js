@@ -4,10 +4,11 @@
 
   var SB = 'https://cxwgpmnmohlvnzumvneo.supabase.co';
   var KEY = 'sb_publishable_pTFm52fuqLOYSC3QbRs5dQ_fZyNZWPj';
-  var VERSION = '1.6.0';
+  var VERSION = '1.7.0';
   var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Work', 'Other'];
-  var EMO = { 'Food out': '🍽️', 'Supermarket': '🛒', 'Coffee': '☕', 'Drinks': '🍹', 'Tobacco': '🚬', 'Shopping': '🛍️', 'Beauty': '💅', 'Workout': '🏋️', 'Health': '💊', 'Car': '🚗', 'Taxi': '🚕', 'Rent': '🏠', 'Phone': '📱', 'Laundry': '🧺', 'Work': '💼', 'Other': '📦' };
-  function cl(c) { return c ? (EMO[c] ? EMO[c] + ' ' : '') + c : c; }
+  var CICON = {"Food out": "<path d=\"M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12m0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3\" />", "Supermarket": "<path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M17 17h-11v-14h-2\" /> <path d=\"M6 5l14 1l-1 7h-13\" />", "Coffee": "<path d=\"M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1\" /> <path d=\"M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5\" /> <path d=\"M16.746 16.726a3 3 0 1 0 .252 -5.555\" />", "Drinks": "<path d=\"M8 21h8\" /> <path d=\"M12 15v6\" /> <path d=\"M5 5a7 2 0 1 0 14 0a7 2 0 1 0 -14 0\" /> <path d=\"M5 5v.388c0 .432 .126 .853 .362 1.206l5 7.509c.633 .951 1.88 1.183 2.785 .517c.191 -.141 .358 -.316 .491 -.517l5 -7.509c.236 -.353 .362 -.774 .362 -1.206v-.388\" />", "Tobacco": "<path d=\"M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235\" />", "Shopping": "<path d=\"M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304\" /> <path d=\"M9 11v-5a3 3 0 0 1 6 0v5\" />", "Beauty": "<path d=\"M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2m-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6\" />", "Workout": "<path d=\"M2 12h1\" /> <path d=\"M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2\" /> <path d=\"M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M9 12h6\" /> <path d=\"M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2\" /> <path d=\"M22 12h-1\" />", "Health": "<path d=\"M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1\" /> <path d=\"M8 15a6 6 0 1 0 12 0v-3\" /> <path d=\"M11 3v2\" /> <path d=\"M6 3v2\" /> <path d=\"M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />", "Car": "<path d=\"M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3\" /> <path d=\"M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14\" /> <path d=\"M3 20l12 0\" /> <path d=\"M18 7v1a1 1 0 0 0 1 1h1\" /> <path d=\"M4 11l10 0\" />", "Taxi": "<path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\" /> <path d=\"M10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M12 14l0 7\" /> <path d=\"M10 12l-6.75 -2\" /> <path d=\"M14 12l6.75 -2\" />", "Rent": "<path d=\"M5 12l-2 0l9 -9l9 9l-2 0\" /> <path d=\"M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7\" /> <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6\" />", "Phone": "<path d=\"M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14\" /> <path d=\"M11 4h2\" /> <path d=\"M12 17v.01\" />", "Laundry": "<path d=\"M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14\" /> <path d=\"M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" /> <path d=\"M8 6h.01\" /> <path d=\"M11 6h.01\" /> <path d=\"M14 6h2\" /> <path d=\"M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0\" />", "Work": "<path d=\"M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9\" /> <path d=\"M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2\" /> <path d=\"M12 12l0 .01\" /> <path d=\"M3 13a20 20 0 0 0 18 0\" />", "Other": "<path d=\"M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />"};
+  function cl(c) { return c; }
+  function catIcon(c, cls) { var p = CICON[c] || CICON['Other']; return '<span class="cicon' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg></span>'; }
   var CURS = ['QAR', 'AED', 'USD', 'EUR', 'SAR', 'GBP', 'BHD', 'OMR', 'KWD'];
   var RATES = { QAR: 1, AED: 0.99115, USD: 3.64, SAR: 0.970667, BHD: 9.68, OMR: 9.4545, KWD: 11.85, EUR: 4.2, GBP: 4.9 };
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -159,14 +160,14 @@
     var max = Math.max.apply(null, rows.map(function (r) { return r.v; })), pers = sum(list.filter(personal));
     return '<div class="card clip">' + rows.map(function (r) {
       var pct = r.c === 'Work' || !pers ? '' : ' <span class="muted small">' + Math.round(r.v / pers * 100) + '%</span>';
-      return '<button class="catrow' + (r.c === 'Work' ? ' work' : '') + '" data-act="cat" data-c="' + esc(r.c) + '" data-scope="' + scope + '"><span>' + esc(cl(r.c)) + (r.c === 'Work' ? '<span class="tag">not in total</span>' : '') + pct + '</span><span class="amt">' + fmt(r.v) + '</span>' +
+      return '<button class="catrow' + (r.c === 'Work' ? ' work' : '') + '" data-act="cat" data-c="' + esc(r.c) + '" data-scope="' + scope + '"><span class="cn">' + catIcon(r.c) + esc(r.c) + (r.c === 'Work' ? '<span class="tag">not in total</span>' : '') + pct + '</span><span class="amt">' + fmt(r.v) + '</span>' +
         '<div class="bar"><div style="width:' + (max ? r.v / max * 100 : 0) + '%"></div></div></button>';
     }).join('') + '</div>';
   }
   function expRow(e) {
     var tags = (e.status === 'pending' ? '<span class="tag p">pending</span>' : '') + (e.category === 'Work' ? '<span class="tag">work</span>' : '');
     var sub = [e.status === 'pending' ? (e.category ? cl(e.category) + '?' : 'No category') : cl(e.category), e.place && e.place !== e.merchant ? e.place : '', e.currency !== 'QAR' ? money(e) : ''].filter(Boolean).join(' · ');
-    return '<button class="item" data-act="edit" data-id="' + e.id + '"><span class="grow"><span class="nm">' + esc(e.merchant || e.category || 'Expense') + tags + '</span><span class="sb">' + esc(sub) + '</span></span><b>' + fmt(e.qar) + '</b></button>';
+    return '<button class="item" data-act="edit" data-id="' + e.id + '">' + catIcon(e.category, 'big') + '<span class="grow"><span class="nm">' + esc(e.merchant || e.category || 'Expense') + tags + '</span><span class="sb">' + esc(sub) + '</span></span><b>' + fmt(e.qar) + '</b></button>';
   }
   function findExp(id) {
     var all = [].concat(cache.pending || [], cache.month || [], cache.year || []);
@@ -188,7 +189,7 @@
       var where = [e.place && e.place !== e.merchant ? e.place : '', e.address].filter(Boolean).join(' · ');
       return '<div class="pend"><div><div class="nm">' + esc(e.merchant || 'Payment') + '</div><div class="sb">' + esc([shortDate(e.date) + (e.source === 'applepay' ? ', ' + timeOf(e.at) : ''), where].filter(Boolean).join(' · ')) + '</div></div>' +
         '<div class="chips"><button class="chip amt" data-act="edit" data-id="' + e.id + '"><b>' + money(e) + '</b>' + (e.currency !== 'QAR' ? '<small>' + fmt(e.qar) + ' QAR</small>' : '') + '</button>' +
-        '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small>' + esc(cl(e.category)) + '</span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
+        '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small><span class="cn">' + catIcon(e.category) + esc(e.category) + '</span></span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
         '<button class="delbtn' + (state.armDel === e.id ? ' arm' : '') + '" data-act="del" data-id="' + e.id + '" aria-label="Delete">' + svg(I.trash, 20) + '</button>' +
         '<button class="okbtn" data-act="confirm" data-id="' + e.id + '" aria-label="Confirm"' + (e.category ? '' : ' disabled') + '>' + svg(I.check, 20) + '</button></div></div>';
     }).join('') + '</div>';
@@ -284,7 +285,7 @@
 
   // ---------- sheets ----------
   function catPills(sel) {
-    return '<div class="pills">' + CATS.map(function (c) { return '<button class="pill' + (c === sel ? ' on' : '') + '" data-c="' + esc(c) + '">' + esc(cl(c)) + '</button>'; }).join('') + '</div>';
+    return '<div class="pills">' + CATS.map(function (c) { return '<button class="pill' + (c === sel ? ' on' : '') + '" data-c="' + esc(c) + '">' + catIcon(c) + esc(c) + '</button>'; }).join('') + '</div>';
   }
   function wirePills(el, onPick) {
     el.querySelectorAll('.pills .pill').forEach(function (b) {
