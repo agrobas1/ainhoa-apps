@@ -4,7 +4,7 @@
 
   var SB = 'https://cxwgpmnmohlvnzumvneo.supabase.co';
   var KEY = 'sb_publishable_pTFm52fuqLOYSC3QbRs5dQ_fZyNZWPj';
-  var VERSION = '1.7.1';
+  var VERSION = '1.7.2';
   var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Work', 'Other'];
   var CICON = {"Food out": "<path d=\"M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12m0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3\" />", "Supermarket": "<path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M17 17h-11v-14h-2\" /> <path d=\"M6 5l14 1l-1 7h-13\" />", "Coffee": "<path d=\"M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1\" /> <path d=\"M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5\" /> <path d=\"M16.746 16.726a3 3 0 1 0 .252 -5.555\" />", "Drinks": "<path d=\"M8 21h8\" /> <path d=\"M12 15v6\" /> <path d=\"M5 5a7 2 0 1 0 14 0a7 2 0 1 0 -14 0\" /> <path d=\"M5 5v.388c0 .432 .126 .853 .362 1.206l5 7.509c.633 .951 1.88 1.183 2.785 .517c.191 -.141 .358 -.316 .491 -.517l5 -7.509c.236 -.353 .362 -.774 .362 -1.206v-.388\" />", "Tobacco": "<path d=\"M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235\" />", "Shopping": "<path d=\"M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304\" /> <path d=\"M9 11v-5a3 3 0 0 1 6 0v5\" />", "Beauty": "<path d=\"M10 6v3\" /> <path d=\"M14 6v3\" /> <path d=\"M5 11a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -8\" /> <path d=\"M10 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M9 3h6v3h-6l0 -3\" />", "Workout": "<path d=\"M2 12h1\" /> <path d=\"M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2\" /> <path d=\"M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M9 12h6\" /> <path d=\"M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2\" /> <path d=\"M22 12h-1\" />", "Health": "<path d=\"M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1\" /> <path d=\"M8 15a6 6 0 1 0 12 0v-3\" /> <path d=\"M11 3v2\" /> <path d=\"M6 3v2\" /> <path d=\"M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />", "Car": "<path d=\"M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3\" /> <path d=\"M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14\" /> <path d=\"M3 20l12 0\" /> <path d=\"M18 7v1a1 1 0 0 0 1 1h1\" /> <path d=\"M4 11l10 0\" />", "Taxi": "<path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5\" />", "Rent": "<path d=\"M5 12l-2 0l9 -9l9 9l-2 0\" /> <path d=\"M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7\" /> <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6\" />", "Phone": "<path d=\"M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14\" /> <path d=\"M11 4h2\" /> <path d=\"M12 17v.01\" />", "Laundry": "<path d=\"M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14\" /> <path d=\"M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" /> <path d=\"M8 6h.01\" /> <path d=\"M11 6h.01\" /> <path d=\"M14 6h2\" /> <path d=\"M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0\" />", "Work": "<path d=\"M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9\" /> <path d=\"M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2\" /> <path d=\"M12 12l0 .01\" /> <path d=\"M3 13a20 20 0 0 0 18 0\" />", "Other": "<path d=\"M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />"};
   function cl(c) { return c; }
@@ -258,23 +258,11 @@
   }
 
   screens['/settings'] = function () {
-    var ingest = SB + '/rest/v1/rpc/ingest_payment', quick = SB + '/rest/v1/rpc/classify_quick';
-    function cp(label, val, show) { return '<div class="copyrow"><div class="grow"><div>' + label + '</div><div class="v">' + esc(show || val) + '</div></div><button class="chip" data-act="copy" data-v="' + esc(val) + '">Copy</button></div>'; }
     var h = '<div class="screen tabbed"><h1>Settings</h1>';
-    h += '<div class="sec">Your key</div><div class="card clip">' + cp('Private key', token || '', token ? token.slice(0, 6) + '…' + token.slice(-4) : 'Not set') +
-      '<div class="copyrow"><input class="input" data-newkey placeholder="Paste a key to change it"><button class="chip" data-act="setkey">Save</button></div></div>';
-    h += '<div class="sec">Apple Pay shortcut</div><div class="card" style="padding:16px"><ol class="steps">' +
-      '<li>Shortcuts → <b>Automation</b> → <b>+</b> → <b>Transaction</b>. Pick your cards, leave all categories, choose <b>Run Immediately</b>. Tap <b>Next</b> → <b>New Blank Automation</b>.</li>' +
-      '<li>Add <b>Get Current Location</b>.</li>' +
-      '<li>Add <b>Get Contents of URL</b> with the <i>Payment URL</i> below. Method <b>POST</b>. Headers: <code>apikey</code> = <i>API key</i>, <code>Content-Type</code> = <code>application/json</code>. Request Body <b>JSON</b> with text fields:<br>' +
-      '<code>p_token</code> = your <i>private key</i><br><code>p_merchant</code> = Shortcut Input → <b>Merchant</b><br><code>p_amount</code> = Shortcut Input → <b>Amount</b><br><code>p_card</code> = Shortcut Input → <b>Card or Pass</b><br>' +
-      '<code>p_lat</code> = Current Location → <b>Latitude</b><br><code>p_lng</code> = Current Location → <b>Longitude</b><br><code>p_address</code> = Current Location → <b>Street</b></li>' +
-      '<li>Add <b>Get Dictionary Value</b>: <code>choices</code> from Contents of URL. Then <b>Split Text</b> by <b>New Lines</b>.</li>' +
-      '<li>Add <b>Choose from List</b> (the split text). Tap <i>Prompt</i> and use another <b>Get Dictionary Value</b> → <code>label</code>.</li>' +
-      '<li>Add a second <b>Get Contents of URL</b> with the <i>Classify URL</i>, same headers, JSON body: <code>p_token</code> = private key, <code>p_id</code> = Dictionary Value <code>id</code> from the first request, <code>p_category</code> = <b>Chosen Item</b>.</li>' +
-      '</ol><p class="muted small" style="margin:12px 0 0">The payment is saved before the question. If you ignore it or pick <b>Later</b>, it waits in Pending classification.</p></div>';
-    h += '<div class="card clip">' + cp('Payment URL', ingest) + cp('Classify URL', quick) + cp('API key', KEY) + '</div>';
-    h += '<div class="sec">About</div><div class="card" style="padding:14px 16px" ><div class="small muted">Expenses ' + VERSION + ' · amounts shown in QAR. AED, USD, SAR, BHD, OMR and KWD are pegged to the dollar, so they convert at a fixed rate; EUR and GBP use an approximate rate.</div></div>';
+    h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Private key</div><div class="v">' + (token ? esc(token.slice(0, 6) + '…' + token.slice(-4)) : 'Not set') + '</div></div>' +
+      '<button class="chip" data-act="showkey">Change</button></div>' +
+      (state.editKey ? '<div class="copyrow"><input class="input" data-newkey placeholder="Paste the new key"><button class="chip" data-act="setkey">Save</button></div>' : '') + '</div>';
+    h += '<div class="muted small" style="text-align:center">Expenses ' + VERSION + ' · amounts in QAR</div>';
     return h + '</div>';
   };
 
@@ -459,6 +447,7 @@
       var list = (src || []).filter(function (e) { return e.status === 'done' && (e.category || 'Other') === c; }).sort(function (a, z) { return a.date < z.date ? 1 : -1; });
       listSheet(cl(c), '<b style="color:var(--ink)">' + fmt(sum(list)) + ' QAR</b> · ' + (b.dataset.scope === 'year' ? state.year : MONTHS[state.m] + ' ' + state.y), list);
     },
+    showkey: function () { state.editKey = !state.editKey; render(); },
     copy: function (b) { (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.v) : Promise.reject()).then(function () { toast('Copied'); }, function () { toast('Could not copy'); }); },
     setkey: function () {
       var v = (document.querySelector('[data-newkey]').value || '').trim();
