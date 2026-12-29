@@ -16,7 +16,7 @@ Personal calorie and macro tracker for iPhone. It is a web app you add to the Ho
 Standard values are approximate reference values from public nutrition tables.
 
 ## Install on iPhone
-1. Open https://agrobas.github.io/food-tracking/ in Safari.
+1. Open https://agrobas1.github.io/ainhoa-apps/ in Safari.
 2. Share → **Add to Home Screen**.
 
 ## Develop
@@ -24,7 +24,7 @@ Plain HTML/CSS/JS, no build step. `node tests/parser.test.js` runs the quick-ent
 When you change files, bump `CACHE` in `sw.js` so phones pick up the new version.
 
 ## Expenses (in `expenses/`)
-A second app in this repo: personal expense tracker in QAR. Open https://agrobas.github.io/food-tracking/expenses/ with the setup link (it carries your private key), then Share → **Add to Home Screen**.
+A second app in this repo: personal expense tracker in QAR. Open https://agrobas1.github.io/ainhoa-apps/expenses/ with the setup link (it carries your private key), then Share → **Add to Home Screen**.
 
 - **Period**: pending payments from Apple Pay (change amount, category, split; the last part is calculated for you), **Add extra** for rent, transfers or cash, total and total by category for the month. Work is shown apart and left out of the personal total.
 - **Pending in bulk**: payments from the same shop are grouped; accept all suggestions at once, or swipe right to accept and left to change.
