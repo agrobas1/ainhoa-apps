@@ -287,3 +287,35 @@ textarea.input{padding:12px 16px;min-height:90px;resize:none;line-height:1.35}
 .chip .cn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .catrow .cn{gap:0}
 .catrow .cn .muted,.catrow .cn .tag{margin-left:6px}
+
+/* currency switch, groups, swipe, budget (1.8) */
+.cursw{display:flex;padding:3px;border-radius:12px;background:var(--chip);flex:none}
+.cursw button{min-width:44px;height:38px;border:none;border-radius:9px;background:transparent;font-size:14px;color:var(--ink2);cursor:pointer;padding:0 8px}
+.cursw button.on{background:#fff;color:var(--acc);font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.btn.slim{min-height:46px;border-color:var(--acc);color:var(--acc);font-size:16px}
+.swipe{position:relative;overflow:hidden;border-top:1px solid var(--line2)}
+.swipe:first-child{border-top:none}
+.swipe .pend{border-top:none;background:var(--card);position:relative;transition:transform .2s;touch-action:pan-y}
+.swipe .pend.moving{transition:none}
+.swbg{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-weight:700;font-size:15px;color:var(--ink2);background:var(--chip)}
+.swbg span{visibility:hidden}
+.swipe.r .swbg span:first-child,.swipe.l .swbg span:last-child{visibility:visible}
+.swipe.r.go .swbg{background:var(--acc);color:#fff}
+.swipe.l.go .swbg{background:var(--ink);color:#fff}
+.ghead{display:flex;align-items:center;gap:8px;width:100%;padding:0;border:none;background:transparent;text-align:left;cursor:pointer;min-height:40px}
+.ghead .nm,.ghead .sb{display:block}
+.chev{color:var(--muted);display:flex;transition:transform .2s}
+.chev.up{transform:rotate(180deg)}
+.chip.still{cursor:default}
+.chips .okbtn.all{width:auto;min-width:60px;padding:0 13px;gap:4px;font-size:15px;font-weight:700;margin-left:auto}
+.gbody{border-top:1px solid var(--line2)}
+.gbody .pend{background:var(--soft);padding-left:26px}
+.budget{padding:16px;display:flex;flex-direction:column;gap:8px;width:100%;text-align:left;cursor:pointer;font-size:15px}
+.budget .bnum{font-size:17px;color:var(--ink2)}
+.budget .bnum b{font-size:26px;color:var(--ink)}
+.budget .bar{display:block}
+.bar.over>div{background:#8A2D1E}
+.overtxt{color:#8A2D1E}
+.sugrow{display:flex;align-items:center;gap:12px;padding:10px 16px;border-top:1px solid var(--line2)}
+.sugrow:first-child{border-top:none}
+.numrow label{display:flex;align-items:center;min-height:50px}

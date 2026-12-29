@@ -4,9 +4,9 @@
 
   var SB = 'https://cxwgpmnmohlvnzumvneo.supabase.co';
   var KEY = 'sb_publishable_pTFm52fuqLOYSC3QbRs5dQ_fZyNZWPj';
-  var VERSION = '1.7.2';
-  var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Work', 'Other'];
-  var CICON = {"Food out": "<path d=\"M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12m0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3\" />", "Supermarket": "<path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M17 17h-11v-14h-2\" /> <path d=\"M6 5l14 1l-1 7h-13\" />", "Coffee": "<path d=\"M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1\" /> <path d=\"M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5\" /> <path d=\"M16.746 16.726a3 3 0 1 0 .252 -5.555\" />", "Drinks": "<path d=\"M8 21h8\" /> <path d=\"M12 15v6\" /> <path d=\"M5 5a7 2 0 1 0 14 0a7 2 0 1 0 -14 0\" /> <path d=\"M5 5v.388c0 .432 .126 .853 .362 1.206l5 7.509c.633 .951 1.88 1.183 2.785 .517c.191 -.141 .358 -.316 .491 -.517l5 -7.509c.236 -.353 .362 -.774 .362 -1.206v-.388\" />", "Tobacco": "<path d=\"M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235\" />", "Shopping": "<path d=\"M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304\" /> <path d=\"M9 11v-5a3 3 0 0 1 6 0v5\" />", "Beauty": "<path d=\"M10 6v3\" /> <path d=\"M14 6v3\" /> <path d=\"M5 11a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -8\" /> <path d=\"M10 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M9 3h6v3h-6l0 -3\" />", "Workout": "<path d=\"M2 12h1\" /> <path d=\"M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2\" /> <path d=\"M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M9 12h6\" /> <path d=\"M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2\" /> <path d=\"M22 12h-1\" />", "Health": "<path d=\"M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1\" /> <path d=\"M8 15a6 6 0 1 0 12 0v-3\" /> <path d=\"M11 3v2\" /> <path d=\"M6 3v2\" /> <path d=\"M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />", "Car": "<path d=\"M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3\" /> <path d=\"M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14\" /> <path d=\"M3 20l12 0\" /> <path d=\"M18 7v1a1 1 0 0 0 1 1h1\" /> <path d=\"M4 11l10 0\" />", "Taxi": "<path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5\" />", "Rent": "<path d=\"M5 12l-2 0l9 -9l9 9l-2 0\" /> <path d=\"M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7\" /> <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6\" />", "Phone": "<path d=\"M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14\" /> <path d=\"M11 4h2\" /> <path d=\"M12 17v.01\" />", "Laundry": "<path d=\"M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14\" /> <path d=\"M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" /> <path d=\"M8 6h.01\" /> <path d=\"M11 6h.01\" /> <path d=\"M14 6h2\" /> <path d=\"M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0\" />", "Work": "<path d=\"M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9\" /> <path d=\"M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2\" /> <path d=\"M12 12l0 .01\" /> <path d=\"M3 13a20 20 0 0 0 18 0\" />", "Other": "<path d=\"M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />"};
+  var VERSION = '1.8';
+  var CATS = ['Food out', 'Supermarket', 'Coffee', 'Drinks', 'Tobacco', 'Shopping', 'Beauty', 'Workout', 'Health', 'Car', 'Taxi', 'Rent', 'Phone', 'Laundry', 'Travel', 'Work', 'Other'];
+  var CICON = {"Food out": "<path d=\"M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12m0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3\" />", "Supermarket": "<path d=\"M4 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M17 17h-11v-14h-2\" /> <path d=\"M6 5l14 1l-1 7h-13\" />", "Coffee": "<path d=\"M3 14c.83 .642 2.077 1.017 3.5 1c1.423 .017 2.67 -.358 3.5 -1c.83 -.642 2.077 -1.017 3.5 -1c1.423 -.017 2.67 .358 3.5 1\" /> <path d=\"M8 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M12 3a2.4 2.4 0 0 0 -1 2a2.4 2.4 0 0 0 1 2\" /> <path d=\"M3 10h14v5a6 6 0 0 1 -6 6h-2a6 6 0 0 1 -6 -6v-5\" /> <path d=\"M16.746 16.726a3 3 0 1 0 .252 -5.555\" />", "Drinks": "<path d=\"M8 21h8\" /> <path d=\"M12 15v6\" /> <path d=\"M5 5a7 2 0 1 0 14 0a7 2 0 1 0 -14 0\" /> <path d=\"M5 5v.388c0 .432 .126 .853 .362 1.206l5 7.509c.633 .951 1.88 1.183 2.785 .517c.191 -.141 .358 -.316 .491 -.517l5 -7.509c.236 -.353 .362 -.774 .362 -1.206v-.388\" />", "Tobacco": "<path d=\"M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235\" />", "Shopping": "<path d=\"M6.331 8h11.339a2 2 0 0 1 1.977 2.304l-1.255 8.152a3 3 0 0 1 -2.966 2.544h-6.852a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304\" /> <path d=\"M9 11v-5a3 3 0 0 1 6 0v5\" />", "Beauty": "<path d=\"M10 6v3\" /> <path d=\"M14 6v3\" /> <path d=\"M5 11a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -8\" /> <path d=\"M10 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M9 3h6v3h-6l0 -3\" />", "Workout": "<path d=\"M2 12h1\" /> <path d=\"M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2\" /> <path d=\"M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M9 12h6\" /> <path d=\"M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1\" /> <path d=\"M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2\" /> <path d=\"M22 12h-1\" />", "Health": "<path d=\"M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1\" /> <path d=\"M8 15a6 6 0 1 0 12 0v-3\" /> <path d=\"M11 3v2\" /> <path d=\"M6 3v2\" /> <path d=\"M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />", "Car": "<path d=\"M14 11h1a2 2 0 0 1 2 2v3a1.5 1.5 0 0 0 3 0v-7l-3 -3\" /> <path d=\"M4 20v-14a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v14\" /> <path d=\"M3 20l12 0\" /> <path d=\"M18 7v1a1 1 0 0 0 1 1h1\" /> <path d=\"M4 11l10 0\" />", "Taxi": "<path d=\"M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5\" />", "Rent": "<path d=\"M5 12l-2 0l9 -9l9 9l-2 0\" /> <path d=\"M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7\" /> <path d=\"M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6\" />", "Phone": "<path d=\"M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14\" /> <path d=\"M11 4h2\" /> <path d=\"M12 17v.01\" />", "Laundry": "<path d=\"M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14\" /> <path d=\"M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\" /> <path d=\"M8 6h.01\" /> <path d=\"M11 6h.01\" /> <path d=\"M14 6h2\" /> <path d=\"M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0\" />", "Travel": "<path d=\"M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3l4 7\" />", "Work": "<path d=\"M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9\" /> <path d=\"M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2\" /> <path d=\"M12 12l0 .01\" /> <path d=\"M3 13a20 20 0 0 0 18 0\" />", "Other": "<path d=\"M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />"};
   function cl(c) { return c; }
   function catIcon(c, cls) { var p = CICON[c] || CICON['Other']; return '<span class="cicon' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg></span>'; }
   var CURS = ['QAR', 'AED', 'USD', 'EUR', 'SAR', 'GBP', 'BHD', 'OMR', 'KWD'];
@@ -26,7 +26,7 @@
   if (km) { token = km[1]; store.set('token', token); history.replaceState(null, '', location.pathname + '#/period'); }
 
   var now = new Date();
-  var state = { y: now.getFullYear(), m: now.getMonth(), year: now.getFullYear(), offline: false, selDay: null };
+  var state = { y: now.getFullYear(), m: now.getMonth(), year: now.getFullYear(), offline: false, selDay: null, cur: store.get('cur') === 'EUR' ? 'EUR' : 'QAR', open: {} };
 
   // ---------- helpers ----------
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -41,12 +41,15 @@
   function fmt0(n) { return Math.round(n || 0).toLocaleString('en-US'); }
   function compact(n) { n = n || 0; if (n >= 10000) return Math.round(n / 1000) + 'k'; if (n >= 1000) return (n / 1000).toFixed(1).replace('.0', '') + 'k'; return String(Math.round(n)); }
   function personal(e) { return e.status === 'done' && e.category !== 'Work'; }
-  function sum(list, f) { return list.reduce(function (a, e) { return a + (f ? f(e) : num(e.qar)); }, 0); }
+  function sum(list, f) { return list.reduce(function (a, e) { return a + (f ? f(e) : val(e)); }, 0); }
   function shortDate(s) { var d = parseISO(s); return DAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()].slice(0, 3); }
   function longDate(s) { var d = parseISO(s); return DAYS[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()]; }
   function timeOf(at) { if (!at) return ''; var d = new Date(at); return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
   function money(e) { return fmt(e.amount) + ' ' + e.currency; }
-  function toQar(a, c) { return r2(a * (RATES[c] || 1)); }
+  // amounts are shown in the currency chosen at the top (QAR or EUR); a payment made in that currency keeps its exact amount
+  function conv(a, from) { return from === state.cur ? a : a * (RATES[from] || 1) / RATES[state.cur]; }
+  function val(e) { return e.currency === state.cur ? num(e.amount) : state.cur === 'QAR' ? num(e.qar) : num(e.qar) / RATES[state.cur]; }
+  function shopKey(m) { return String(m || '').toLowerCase().replace(/[0-9#*]+/g, ' ').replace(/\s+/g, ' ').trim(); }
 
   var I = {
     period: '<path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/>',
@@ -131,8 +134,9 @@
   }
 
   // ---------- data ----------
-  var cache = { pending: null, month: null, monthKey: '', year: null, yearKey: '' };
+  var cache = { budget: store.get('c_budget'), pending: null, month: null, monthKey: '', year: null, yearKey: '' };
   function loadPending() { return rpc('list_pending', {}, 'pending').then(function (j) { cache.pending = j; lookupPlaces(j); return j; }); }
+  function loadBudget() { return rpc('get_budget', {}, 'budget').then(function (j) { cache.budget = j; return j; }); }
   function loadMonth(y, m) {
     var r = monthRange(y, m), key = y + '-' + m;
     return rpc('list_range', { p_from: r[0], p_to: r[1] }, 'm' + key).then(function (j) { cache.month = j; cache.monthKey = key; return j; });
@@ -149,7 +153,7 @@
   }
   function byCategory(list) {
     var t = {};
-    list.filter(function (e) { return e.status === 'done'; }).forEach(function (e) { t[e.category || 'Other'] = (t[e.category || 'Other'] || 0) + num(e.qar); });
+    list.filter(function (e) { return e.status === 'done'; }).forEach(function (e) { t[e.category || 'Other'] = (t[e.category || 'Other'] || 0) + val(e); });
     return Object.keys(t).map(function (c) { return { c: c, v: t[c] }; }).sort(function (a, b) {
       if ((a.c === 'Work') !== (b.c === 'Work')) return a.c === 'Work' ? 1 : -1; return b.v - a.v;
     });
@@ -160,14 +164,16 @@
     var max = Math.max.apply(null, rows.map(function (r) { return r.v; })), pers = sum(list.filter(personal));
     return '<div class="card clip">' + rows.map(function (r) {
       var pct = r.c === 'Work' || !pers ? '' : ' <span class="muted small">' + Math.round(r.v / pers * 100) + '%</span>';
+      var lim = scope === 'month' && cache.budget && cache.budget.limits ? num(cache.budget.limits[r.c]) : 0, cap = lim ? conv(lim, cache.budget.currency) : 0;
+      if (cap) pct = ' <span class="muted small">of ' + fmt0(cap) + '</span>';
       return '<button class="catrow' + (r.c === 'Work' ? ' work' : '') + '" data-act="cat" data-c="' + esc(r.c) + '" data-scope="' + scope + '"><span class="cn">' + catIcon(r.c) + esc(r.c) + (r.c === 'Work' ? '<span class="tag">not in total</span>' : '') + pct + '</span><span class="amt">' + fmt(r.v) + '</span>' +
-        '<div class="bar"><div style="width:' + (max ? r.v / max * 100 : 0) + '%"></div></div></button>';
+        '<div class="bar' + (cap && r.v > cap ? ' over' : '') + '"><div style="width:' + (cap ? Math.min(100, r.v / cap * 100) : max ? r.v / max * 100 : 0) + '%"></div></div></button>';
     }).join('') + '</div>';
   }
   function expRow(e) {
     var tags = (e.status === 'pending' ? '<span class="tag p">pending</span>' : '') + (e.category === 'Work' ? '<span class="tag">work</span>' : '');
-    var sub = [e.status === 'pending' ? (e.category ? cl(e.category) + '?' : 'No category') : cl(e.category), e.place && e.place !== e.merchant ? e.place : '', e.currency !== 'QAR' ? money(e) : ''].filter(Boolean).join(' · ');
-    return '<button class="item" data-act="edit" data-id="' + e.id + '">' + catIcon(e.category, 'big') + '<span class="grow"><span class="nm">' + esc(e.merchant || e.category || 'Expense') + tags + '</span><span class="sb">' + esc(sub) + '</span></span><b>' + fmt(e.qar) + '</b></button>';
+    var sub = [e.status === 'pending' ? (e.category ? cl(e.category) + '?' : 'No category') : cl(e.category), e.place && e.place !== e.merchant ? e.place : '', e.currency !== state.cur ? money(e) : ''].filter(Boolean).join(' · ');
+    return '<button class="item" data-act="edit" data-id="' + e.id + '">' + catIcon(e.category, 'big') + '<span class="grow"><span class="nm">' + esc(e.merchant || e.category || 'Expense') + tags + '</span><span class="sb">' + esc(sub) + '</span></span><b>' + fmt(val(e)) + '</b></button>';
   }
   function findExp(id) {
     var all = [].concat(cache.pending || [], cache.month || [], cache.year || []);
@@ -176,39 +182,96 @@
   }
   function offlineNote() { return state.offline ? '<div class="offline">Offline — showing the last saved data</div>' : ''; }
 
+  function curSwitch() {
+    return '<div class="cursw" role="group" aria-label="Currency">' + [['QAR', 'QAR'], ['EUR', '€']].map(function (c) {
+      return '<button data-act="cur" data-c="' + c[0] + '" class="' + (state.cur === c[0] ? 'on' : '') + '" aria-pressed="' + (state.cur === c[0]) + '">' + c[1] + '</button>';
+    }).join('') + '</div>';
+  }
+
+  // pending payments of the same shop go together
+  function pendGroups(pend) {
+    var by = {}, out = [];
+    pend.forEach(function (e) {
+      var k = shopKey(e.merchant) || e.id;
+      if (!by[k]) { by[k] = { key: k, list: [] }; out.push(by[k]); }
+      by[k].list.push(e);
+    });
+    out.forEach(function (g) {
+      var c = g.list[0].category;
+      g.category = g.list.every(function (e) { return e.category === c; }) ? c : null;
+      g.name = g.list[0].merchant || 'Payment';
+    });
+    return out.sort(function (a, b) { return (b.list.length > 1 ? b.list.length : 0) - (a.list.length > 1 ? a.list.length : 0); });
+  }
+  function findGroup(k) { return pendGroups(cache.pending || []).filter(function (g) { return g.key === k; })[0]; }
+  function catChip(c, attrs) {
+    return '<button class="chip' + (c ? ' guess' : ' none') + '" ' + attrs + '>' + (c ? '<span class="cl"><small>Suggested</small><span class="cn">' + catIcon(c) + esc(c) + '</span></span>' : 'Choose category') + svg(I.down, 14) + '</button>';
+  }
+  function swipeRow(attrs, c, inner) {
+    return '<div class="swipe"><div class="swbg" aria-hidden="true"><span>' + (c ? 'Accept' : 'Choose') + '</span><span>Change</span></div><div class="pend" data-sw ' + attrs + '>' + inner + '</div></div>';
+  }
+  function pendRow(e) {
+    var where = [e.place && e.place !== e.merchant ? e.place : '', e.address].filter(Boolean).join(' · ');
+    return swipeRow('data-id="' + e.id + '"', e.category, '<div><div class="nm">' + esc(e.merchant || 'Payment') + '</div><div class="sb">' + esc([shortDate(e.date) + (e.source === 'applepay' ? ', ' + timeOf(e.at) : ''), where].filter(Boolean).join(' · ')) + '</div></div>' +
+      '<div class="chips"><button class="chip amt" data-act="edit" data-id="' + e.id + '"><b>' + money(e) + '</b>' + (e.currency !== state.cur ? '<small>' + fmt(val(e)) + ' ' + state.cur + '</small>' : '') + '</button>' +
+      catChip(e.category, 'data-act="pick" data-id="' + e.id + '"') +
+      '<button class="delbtn' + (state.armDel === e.id ? ' arm' : '') + '" data-act="del" data-id="' + e.id + '" aria-label="Delete">' + svg(I.trash, 20) + '</button>' +
+      '<button class="okbtn" data-act="confirm" data-id="' + e.id + '" aria-label="Confirm"' + (e.category ? '' : ' disabled') + '>' + svg(I.check, 20) + '</button></div>');
+  }
+  function groupRow(g) {
+    var open = !!state.open[g.key], k = esc(g.key), n = g.list.length;
+    var ds = g.list.map(function (e) { return e.date; }).sort(), span = ds[0] === ds[n - 1] ? shortDate(ds[0]) : shortDate(ds[0]) + ' – ' + shortDate(ds[n - 1]);
+    return swipeRow('data-g="' + k + '"', g.category, '<button class="ghead" data-act="gopen" data-g="' + k + '" aria-expanded="' + open + '"><span class="grow"><span class="nm">' + esc(g.name) + '<span class="tag">' + n + ' payments</span></span><span class="sb">' + span + '</span></span><span class="chev' + (open ? ' up' : '') + '">' + svg(I.down, 20) + '</span></button>' +
+      '<div class="chips"><span class="chip amt still"><b>' + fmt(sum(g.list)) + ' ' + state.cur + '</b><small>total</small></span>' + catChip(g.category, 'data-act="gpick" data-g="' + k + '"') +
+      '<button class="okbtn all" data-act="gok" data-g="' + k + '" aria-label="Confirm all ' + n + '"' + (g.category ? '' : ' disabled') + '>' + svg(I.check, 18) + n + '</button></div>') +
+      (open ? '<div class="gbody">' + g.list.map(pendRow).join('') + '</div>' : '');
+  }
+  function pendingList(pend) {
+    var sug = pend.filter(function (e) { return e.category; }).length;
+    return (sug > 1 ? '<button class="btn outline slim" data-act="acceptall">' + svg(I.check, 20) + 'Accept ' + sug + ' suggestions</button>' : '') +
+      '<div class="card clip">' + pendGroups(pend).map(function (g) { return g.list.length > 1 ? groupRow(g) : pendRow(g.list[0]); }).join('') + '</div>';
+  }
+
+  // pending payments count too (unless they look like Work): the money is already gone
+  function budgetCard(list) {
+    var b = cache.budget; if (!b) return '';
+    if (!num(b.amount)) return '<button class="dashed" data-act="budget">' + svg(I.plus, 20) + 'Set a monthly budget</button>';
+    var cap = conv(num(b.amount), b.currency), used = list.filter(function (e) { return e.category !== 'Work'; }), spent = sum(used), left = cap - spent;
+    var np = used.filter(function (e) { return e.status === 'pending'; }).length;
+    var isCur = state.y === now.getFullYear() && state.m === now.getMonth(), days = new Date(state.y, state.m + 1, 0).getDate() - now.getDate() + 1;
+    var line = left < 0 ? '<b class="overtxt">' + fmt0(-left) + ' ' + state.cur + ' over</b>' : '<b>' + fmt0(left) + ' ' + state.cur + ' left</b>' + (isCur ? ' · ' + fmt0(left / days) + ' per day for ' + days + (days === 1 ? ' day' : ' days') : '');
+    return '<button class="card budget" data-act="budget"><span class="between"><span class="muted small">Budget · ' + MONTHS[state.m] + '</span><span class="muted small">' + Math.round(spent / cap * 100) + '%</span></span>' +
+      '<span class="bnum"><b>' + fmt0(spent) + '</b> of ' + fmt0(cap) + ' ' + state.cur + '</span><span class="bar big' + (left < 0 ? ' over' : '') + '"><div style="width:' + Math.min(100, spent / cap * 100) + '%"></div></span>' +
+      '<span class="bline">' + line + '</span><span class="muted small">Work not included' + (np ? ' · counts ' + np + ' pending' : '') + '</span></button>';
+  }
+
   // ---------- screens ----------
   var screens = {}, route = '/period';
 
   screens['/period'] = function () {
     var pend = cache.pending, list = cache.monthKey === state.y + '-' + state.m ? cache.month : null;
-    var h = '<div class="screen tabbed"><div class="between"><h1>Expenses</h1><button class="iconbtn" data-act="reload" aria-label="Refresh">' + svg(I.refresh) + '</button></div>' + monthBar() + offlineNote();
+    var h = '<div class="screen tabbed"><div class="between"><h1 class="grow">Expenses</h1>' + curSwitch() + '<button class="iconbtn" data-act="reload" aria-label="Refresh">' + svg(I.refresh) + '</button></div>' + monthBar() + offlineNote();
+    if (list) h += budgetCard(list);
     h += '<div class="sec">Pending classification' + (pend && pend.length ? '<span class="count">' + pend.length + '</span>' : '') + '</div>';
     if (!pend) h += '<div class="card"><div class="empty">Loading…</div></div>';
     else if (!pend.length) h += '<div class="card"><div class="empty">All classified ✓</div></div>';
-    else h += '<div class="card clip">' + pend.map(function (e) {
-      var where = [e.place && e.place !== e.merchant ? e.place : '', e.address].filter(Boolean).join(' · ');
-      return '<div class="pend"><div><div class="nm">' + esc(e.merchant || 'Payment') + '</div><div class="sb">' + esc([shortDate(e.date) + (e.source === 'applepay' ? ', ' + timeOf(e.at) : ''), where].filter(Boolean).join(' · ')) + '</div></div>' +
-        '<div class="chips"><button class="chip amt" data-act="edit" data-id="' + e.id + '"><b>' + money(e) + '</b>' + (e.currency !== 'QAR' ? '<small>' + fmt(e.qar) + ' QAR</small>' : '') + '</button>' +
-        '<button class="chip' + (e.category ? ' guess' : ' none') + '" data-act="pick" data-id="' + e.id + '">' + (e.category ? '<span class="cl"><small>Suggested</small><span class="cn">' + catIcon(e.category) + esc(e.category) + '</span></span>' : 'Choose category') + svg(I.down, 14) + '</button>' +
-        '<button class="delbtn' + (state.armDel === e.id ? ' arm' : '') + '" data-act="del" data-id="' + e.id + '" aria-label="Delete">' + svg(I.trash, 20) + '</button>' +
-        '<button class="okbtn" data-act="confirm" data-id="' + e.id + '" aria-label="Confirm"' + (e.category ? '' : ' disabled') + '>' + svg(I.check, 20) + '</button></div></div>';
-    }).join('') + '</div>';
+    else h += pendingList(pend);
     h += '<button class="dashed" data-act="add">' + svg(I.plus, 20) + 'Add extra</button>';
     if (!list) { h += '<div class="card"><div class="empty">Loading…</div></div></div>'; return h; }
     var pers = sum(list.filter(personal)), work = sum(list.filter(function (e) { return e.status === 'done' && e.category === 'Work'; }));
     var np = list.filter(function (e) { return e.status === 'pending'; }).length;
-    h += '<div class="card totcard"><div class="muted small">Total · personal</div><div class="big">' + fmt(pers) + '<span class="cur">QAR</span></div>' +
-      (work || np ? '<div class="muted small">' + [work ? 'Work ' + fmt(work) + ' QAR (not included)' : '', np ? np + ' pending not counted yet' : ''].filter(Boolean).join(' · ') + '</div>' : '') + '</div>';
+    h += '<div class="card totcard"><div class="muted small">Total · personal</div><div class="big">' + fmt(pers) + '<span class="cur">' + state.cur + '</span></div>' +
+      (work || np ? '<div class="muted small">' + [work ? 'Work ' + fmt(work) + ' ' + state.cur + ' (not included)' : '', np ? np + ' pending not counted yet' : ''].filter(Boolean).join(' · ') + '</div>' : '') + '</div>';
     h += '<div class="sec">Total by category</div>' + catList(list, 'month');
     return h + '</div>';
   };
 
   screens['/month'] = function () {
     var list = cache.monthKey === state.y + '-' + state.m ? cache.month : null;
-    var h = '<div class="screen tabbed"><h1>Monthly view</h1>' + monthBar() + offlineNote();
+    var h = '<div class="screen tabbed"><div class="between"><h1>Monthly view</h1>' + curSwitch() + '</div>' + monthBar() + offlineNote();
     if (!list) return h + '<div class="card"><div class="empty">Loading…</div></div></div>';
     var days = {}, pendDays = {};
-    list.forEach(function (e) { if (personal(e)) days[e.date] = (days[e.date] || 0) + num(e.qar); if (e.status === 'pending') pendDays[e.date] = 1; });
+    list.forEach(function (e) { if (personal(e)) days[e.date] = (days[e.date] || 0) + val(e); if (e.status === 'pending') pendDays[e.date] = 1; });
     var pers = sum(list.filter(personal)), first = new Date(state.y, state.m, 1), nd = new Date(state.y, state.m + 1, 0).getDate();
     var isCur = state.y === now.getFullYear() && state.m === now.getMonth(), elapsed = isCur ? now.getDate() : nd;
     var maxDay = Object.keys(days).reduce(function (a, d) { return days[d] > (days[a] || 0) ? d : a; }, '');
@@ -221,12 +284,12 @@
     var td = today();
     for (var d = 1; d <= nd; d++) {
       var ds = iso(new Date(state.y, state.m, d)), v = days[ds] || 0;
-      h += '<button class="cell' + (v ? ' has ' + (v >= 300 ? 'l3' : v >= 100 ? 'l2' : 'l1') : ' zero') + (ds === td ? ' today' : '') + (ds === state.selDay ? ' sel' : '') + '" data-act="day" data-d="' + ds + '"><span class="d">' + d + '</span>' +
+      h += '<button class="cell' + (v ? ' has ' + (v >= conv(300, 'QAR') ? 'l3' : v >= conv(100, 'QAR') ? 'l2' : 'l1') : ' zero') + (ds === td ? ' today' : '') + (ds === state.selDay ? ' sel' : '') + '" data-act="day" data-d="' + ds + '"><span class="d">' + d + '</span>' +
         (v ? '<span class="k">' + compact(v) + '</span>' : '') + (pendDays[ds] ? '<span class="p"></span>' : '') + '</button>';
     }
     h += '</div></div>';
     var keys = Object.keys(days).sort().reverse();
-    h += '<div class="sec">Day by day · QAR</div>';
+    h += '<div class="sec">Day by day · ' + state.cur + '</div>';
     h += keys.length ? '<div class="card clip">' + keys.map(function (k) {
       return '<button class="drow" data-act="day" data-d="' + k + '"><span>' + shortDate(k) + '</span><b>' + fmt(days[k]) + '</b></button>';
     }).join('') + '</div>' : '<div class="card"><div class="empty">No personal expenses this month.</div></div>';
@@ -236,10 +299,10 @@
 
   screens['/year'] = function () {
     var list = cache.yearKey === String(state.year) ? cache.year : null;
-    var h = '<div class="screen tabbed"><h1>Yearly view</h1><div class="monthbar"><button class="iconbtn" data-act="yprev" aria-label="Previous year">' + svg(I.left) + '</button><div class="t">' + state.year + '</div><button class="iconbtn" data-act="ynext" aria-label="Next year">' + svg(I.right) + '</button></div>' + offlineNote();
+    var h = '<div class="screen tabbed"><div class="between"><h1>Yearly view</h1>' + curSwitch() + '</div><div class="monthbar"><button class="iconbtn" data-act="yprev" aria-label="Previous year">' + svg(I.left) + '</button><div class="t">' + state.year + '</div><button class="iconbtn" data-act="ynext" aria-label="Next year">' + svg(I.right) + '</button></div>' + offlineNote();
     if (!list) return h + '<div class="card"><div class="empty">Loading…</div></div></div>';
     var mt = []; for (var i = 0; i < 12; i++) mt.push(0);
-    list.forEach(function (e) { if (personal(e)) mt[parseISO(e.date).getMonth()] += num(e.qar); });
+    list.forEach(function (e) { if (personal(e)) mt[parseISO(e.date).getMonth()] += val(e); });
     var tot = mt.reduce(function (a, b) { return a + b; }, 0), max = Math.max.apply(null, mt);
     var months = state.year < now.getFullYear() ? 12 : state.year > now.getFullYear() ? 0 : now.getMonth() + 1;
     h += '<div class="stats3"><div class="card stat"><div class="muted small">Total</div><div class="v">' + fmt0(tot) + '</div></div>' +
@@ -258,11 +321,13 @@
   }
 
   screens['/settings'] = function () {
+    var b = cache.budget;
     var h = '<div class="screen tabbed"><h1>Settings</h1>';
+    h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Monthly budget</div><div class="muted small">' + (b ? (num(b.amount) ? fmt0(b.amount) + ' ' + esc(b.currency) + ', Work not included' : 'Not set') : 'Loading…') + '</div></div><button class="chip" data-act="budget"' + (b ? '' : ' disabled') + '>Change</button></div></div>';
     h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Private key</div><div class="v">' + (token ? esc(token.slice(0, 6) + '…' + token.slice(-4)) : 'Not set') + '</div></div>' +
       '<button class="chip" data-act="showkey">Change</button></div>' +
       (state.editKey ? '<div class="copyrow"><input class="input" data-newkey placeholder="Paste the new key"><button class="chip" data-act="setkey">Save</button></div>' : '') + '</div>';
-    h += '<div class="muted small" style="text-align:center">Expenses ' + VERSION + ' · amounts in QAR</div>';
+    h += '<div class="muted small" style="text-align:center">Expenses ' + VERSION + '</div>';
     return h + '</div>';
   };
 
@@ -293,12 +358,56 @@
   // one-tap category, then OK
   function pickSheet(e) {
     var sel = e.category;
-    modal('<h2>' + esc(e.merchant || 'Payment') + '</h2><div class="muted">' + money(e) + (e.currency !== 'QAR' ? ' · ' + fmt(e.qar) + ' QAR' : '') + '</div>' + catPills(sel) +
+    modal('<h2>' + esc(e.merchant || 'Payment') + '</h2><div class="muted">' + money(e) + (e.currency !== state.cur ? ' · ' + fmt(val(e)) + ' ' + state.cur + '' : '') + '</div>' + catPills(sel) +
       '<button class="btn" data-ok' + (sel ? '' : ' disabled') + '>OK</button><button class="btn ghost" data-split>Split or change amount</button>', function (el) {
         var ok = el.querySelector('[data-ok]');
         wirePills(el, function (c) { sel = c; ok.disabled = false; });
         ok.onclick = function () { ok.disabled = true; saveParts(e, e.date, e.merchant, e.currency, [{ category: sel, amount: num(e.amount) }]); };
         el.querySelector('[data-split]').onclick = function () { editSheet(Object.assign({}, e, { category: sel }), true); };
+      });
+  }
+
+  function classifyMany(ids, c, btn) {
+    if (btn) btn.disabled = true;
+    rpc('classify_many', { p_ids: ids, p_category: c || null }).then(function (j) { closeModal(); toast(j.count + ' classified' + (c ? ' · ' + c : '')); refresh(); },
+      function (e) { fail(e); if (btn) btn.disabled = false; });
+  }
+  function groupIds(g) { return g.list.map(function (e) { return e.id; }); }
+  function groupSheet(g) {
+    var sel = g.category, n = g.list.length;
+    modal('<h2>' + esc(g.name) + '</h2><div class="muted">' + n + ' payments · ' + fmt(sum(g.list)) + ' ' + state.cur + '</div>' + catPills(sel) +
+      '<button class="btn" data-ok' + (sel ? '' : ' disabled') + '>Classify ' + n + '</button>', function (el) {
+        var ok = el.querySelector('[data-ok]');
+        wirePills(el, function (c) { sel = c; ok.disabled = false; });
+        ok.onclick = function () { classifyMany(groupIds(g), sel, ok); };
+      });
+  }
+  function acceptSheet() {
+    var list = (cache.pending || []).filter(function (e) { return e.category; }), by = {};
+    list.forEach(function (e) { (by[e.category] = by[e.category] || []).push(e); });
+    modal('<div class="between"><h2>Accept suggestions</h2><button class="xbtn" data-close-btn aria-label="Close">' + svg(I.x, 20) + '</button></div><div class="card clip">' +
+      Object.keys(by).sort(function (a, b) { return by[b].length - by[a].length; }).map(function (c) {
+        var shops = by[c].map(function (e) { return e.merchant || 'Payment'; }).filter(function (m, i, a) { return a.indexOf(m) === i; });
+        return '<div class="sugrow">' + catIcon(c, 'big') + '<div class="grow"><div>' + esc(c) + '<span class="tag">' + by[c].length + '</span></div><div class="muted small">' + esc(shops.join(', ')) + '</div></div><b>' + fmt(sum(by[c])) + '</b></div>';
+      }).join('') + '</div><button class="btn" data-ok>Classify ' + list.length + '</button>', function (el) {
+        var ok = el.querySelector('[data-ok]'); ok.onclick = function () { classifyMany(list.map(function (e) { return e.id; }), null, ok); };
+      });
+  }
+  function budgetSheet() {
+    var b = cache.budget; if (!b) return;
+    var lim = b.limits || {};
+    modal('<div class="between"><h2>Monthly budget</h2><button class="xbtn" data-close-btn aria-label="Close">' + svg(I.x, 20) + '</button></div>' +
+      '<div class="field"><label>Budget for the month, without Work</label><div class="amtrow"><input class="input" data-amt inputmode="decimal" value="' + (num(b.amount) || '') + '" placeholder="0">' + curSelect(b.currency, 'data-cur') + '</div></div>' +
+      '<div class="field"><label>Limit per category · optional, same currency</label><div class="card clip">' + CATS.filter(function (c) { return c !== 'Work'; }).map(function (c, i) {
+        return '<div class="numrow"><label for="lim' + i + '">' + catIcon(c) + esc(c) + '</label><input id="lim' + i + '" data-lim="' + esc(c) + '" inputmode="decimal" placeholder="No limit" value="' + (num(lim[c]) || '') + '"></div>';
+      }).join('') + '</div></div><button class="btn" data-ok>Save</button>', function (el) {
+        var ok = el.querySelector('[data-ok]');
+        ok.onclick = function () {
+          var l = {}; el.querySelectorAll('[data-lim]').forEach(function (i) { if (num(i.value) > 0) l[i.dataset.lim] = num(i.value); });
+          ok.disabled = true;
+          rpc('set_budget', { p_amount: Math.max(0, num(el.querySelector('[data-amt]').value)), p_currency: el.querySelector('[data-cur]').value, p_limits: l }, 'budget')
+            .then(function (j) { cache.budget = j; closeModal(); toast('Budget saved'); render(); }, function (e) { fail(e); ok.disabled = false; });
+        };
       });
   }
 
@@ -313,7 +422,7 @@
         '<div class="field"><label>Shop / note</label><input class="input" data-mer value="' + esc(e.merchant || '') + '" placeholder="Optional"></div>' +
         '<div class="field"><label>Date</label><input class="input" type="date" data-date value="' + esc(e.date) + '"></div>' +
         '<div class="field"><label>Amount</label><div class="amtrow"><input class="input" data-total inputmode="decimal" value="' + (total || '') + '">' + curSelect(cur, 'data-cur') + '</div>' +
-        (cur !== 'QAR' ? '<div class="muted small">≈ ' + fmt(toQar(total, cur)) + ' QAR</div>' : '') + '</div>';
+        (cur !== state.cur ? '<div class="muted small">≈ ' + fmt(conv(total, cur)) + ' ' + state.cur + '</div>' : '') + '</div>';
       if (!parts) {
         h += '<div class="field"><label>Category</label>' + catPills(cat) + '</div><button class="linkbtn" data-split>' + svg(I.plus, 18) + 'Split into categories</button>';
       } else {
@@ -391,7 +500,7 @@
     modal('<div class="between"><h2>Add extra</h2><button class="xbtn" data-close-btn aria-label="Close">' + svg(I.x, 20) + '</button></div>' +
       '<div class="field"><label>Date</label><input class="input" type="date" data-date value="' + d0 + '"></div>' +
       '<div class="field"><label>Category</label>' + catPills('') + '</div>' +
-      '<div class="field"><label>Amount</label><div class="amtrow"><input class="input" data-amt inputmode="decimal" placeholder="0.00">' + curSelect('QAR', 'data-cur') + '</div></div>' +
+      '<div class="field"><label>Amount</label><div class="amtrow"><input class="input" data-amt inputmode="decimal" placeholder="0.00">' + curSelect(state.cur, 'data-cur') + '</div></div>' +
       '<div class="field"><label>Note</label><input class="input" data-note placeholder="Optional, e.g. Rent December"></div>' +
       '<div class="err" data-err></div><button class="btn" data-ok>Save</button>', function (el) {
         wirePills(el, function (c) { cat = c; });
@@ -416,7 +525,7 @@
   function daySheet(ds) {
     var list = (cache.month || []).filter(function (e) { return e.date === ds; });
     var pers = sum(list.filter(personal)), work = sum(list.filter(function (e) { return e.status === 'done' && e.category === 'Work'; }));
-    listSheet(longDate(ds), '<b style="color:var(--ink)">' + fmt(pers) + ' QAR</b> personal' + (work ? ' · Work ' + fmt(work) : ''), list.slice().reverse());
+    listSheet(longDate(ds), '<b style="color:var(--ink)">' + fmt(pers) + ' ' + state.cur + '</b> personal' + (work ? ' · Work ' + fmt(work) : ''), list.slice().reverse());
   }
 
   // ---------- actions ----------
@@ -428,6 +537,12 @@
     gomonth: function (b) { state.y = state.year; state.m = +b.dataset.m; location.hash = '#/month'; },
     reload: function () { refresh(); toast('Updated'); },
     add: addSheet,
+    cur: function (b) { state.cur = b.dataset.c; store.set('cur', state.cur); render(); },
+    budget: budgetSheet,
+    acceptall: acceptSheet,
+    gopen: function (b) { state.open[b.dataset.g] = !state.open[b.dataset.g]; render(); },
+    gpick: function (b) { var g = findGroup(b.dataset.g); if (g) groupSheet(g); },
+    gok: function (b) { var g = findGroup(b.dataset.g); if (g && g.category) classifyMany(groupIds(g), g.category, b); },
     pick: function (b) { var e = findExp(b.dataset.id); if (e) pickSheet(e); },
     edit: function (b) { var e = findExp(b.dataset.id); if (e) editSheet(e); },
     confirm: function (b) { var e = findExp(b.dataset.id); if (e && e.category) { b.disabled = true; saveParts(e, e.date, e.merchant, e.currency, [{ category: e.category, amount: num(e.amount) }]); } },
@@ -445,7 +560,7 @@
     cat: function (b) {
       var src = b.dataset.scope === 'year' ? cache.year : cache.month, c = b.dataset.c;
       var list = (src || []).filter(function (e) { return e.status === 'done' && (e.category || 'Other') === c; }).sort(function (a, z) { return a.date < z.date ? 1 : -1; });
-      listSheet(cl(c), '<b style="color:var(--ink)">' + fmt(sum(list)) + ' QAR</b> · ' + (b.dataset.scope === 'year' ? state.year : MONTHS[state.m] + ' ' + state.y), list);
+      listSheet(cl(c), '<b style="color:var(--ink)">' + fmt(sum(list)) + ' ' + state.cur + '</b> · ' + (b.dataset.scope === 'year' ? state.year : MONTHS[state.m] + ' ' + state.y), list);
     },
     showkey: function () { state.editKey = !state.editKey; render(); },
     copy: function (b) { (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.v) : Promise.reject()).then(function () { toast('Copied'); }, function () { toast('Could not copy'); }); },
@@ -473,9 +588,10 @@
     render();
     if (!token) return;
     var jobs = [];
-    if (route === '/period') jobs.push(loadPending(), loadMonth(state.y, state.m));
+    if (route === '/period') jobs.push(loadPending(), loadMonth(state.y, state.m), loadBudget());
     else if (route === '/month') jobs.push(loadMonth(state.y, state.m));
     else if (route === '/year') jobs.push(loadYear(state.year));
+    else if (route === '/settings') jobs.push(loadBudget());
     if (jobs.length) Promise.all(jobs).then(render, function (e) { fail(e); render(); });
   }
   function onRoute() {
@@ -492,6 +608,35 @@
     var f = actions[b.dataset.act];
     if (f) { ev.preventDefault(); f(b); }
   });
+
+  // swipe a pending row: right accepts the suggestion, left changes the category
+  var sw = null;
+  document.addEventListener('touchstart', function (ev) {
+    var el = ev.target.closest('[data-sw]'); sw = null;
+    if (el && ev.touches.length === 1) sw = { el: el, x: ev.touches[0].clientX, y: ev.touches[0].clientY, dx: 0, on: false };
+  }, { passive: true });
+  document.addEventListener('touchmove', function (ev) {
+    if (!sw) return;
+    var dx = ev.touches[0].clientX - sw.x, dy = ev.touches[0].clientY - sw.y;
+    if (!sw.on) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { sw = null; return; }
+      if (Math.abs(dx) < 12) return;
+      sw.on = true; sw.el.classList.add('moving');
+    }
+    ev.preventDefault();
+    sw.dx = Math.max(-130, Math.min(130, dx)); sw.el.style.transform = 'translateX(' + sw.dx + 'px)';
+    sw.el.parentNode.className = 'swipe ' + (sw.dx > 0 ? 'r' : 'l') + (Math.abs(sw.dx) > 80 ? ' go' : '');
+  }, { passive: false });
+  function swipeEnd(ev) {
+    var s = sw; sw = null; if (!s || !s.on) return;
+    s.el.classList.remove('moving'); s.el.style.transform = '';
+    if (ev.type === 'touchcancel' || Math.abs(s.dx) <= 80) return;
+    if (s.el.dataset.g) { var g = findGroup(s.el.dataset.g); if (g) { if (s.dx > 0 && g.category) classifyMany(groupIds(g), g.category); else groupSheet(g); } return; }
+    var e = findExp(s.el.dataset.id); if (!e) return;
+    if (s.dx > 0 && e.category) classifyMany([e.id], null); else pickSheet(e);
+  }
+  document.addEventListener('touchend', swipeEnd); document.addEventListener('touchcancel', swipeEnd);
+
   window.addEventListener('hashchange', onRoute);
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { now = new Date(); refresh(); } });
 
