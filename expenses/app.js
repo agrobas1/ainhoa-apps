@@ -232,17 +232,19 @@
       '<div class="card clip">' + pendGroups(pend).map(function (g) { return g.list.length > 1 ? groupRow(g) : pendRow(g.list[0]); }).join('') + '</div>';
   }
 
-  // pending payments count too (unless they look like Work): the money is already gone
+  var NOBUDGET = ['Work', 'Rent']; // left out of the budget
+  function inBudget(c) { return NOBUDGET.indexOf(c) < 0; }
+  // pending payments count too (unless they look like Work or Rent): the money is already gone
   function budgetCard(list) {
     var b = cache.budget; if (!b) return '';
     if (!num(b.amount)) return '<button class="dashed" data-act="budget">' + svg(I.plus, 20) + 'Set a monthly budget</button>';
-    var cap = conv(num(b.amount), b.currency), used = list.filter(function (e) { return e.category !== 'Work'; }), spent = sum(used), left = cap - spent;
+    var cap = conv(num(b.amount), b.currency), used = list.filter(function (e) { return inBudget(e.category); }), spent = sum(used), left = cap - spent;
     var np = used.filter(function (e) { return e.status === 'pending'; }).length;
     var isCur = state.y === now.getFullYear() && state.m === now.getMonth(), days = new Date(state.y, state.m + 1, 0).getDate() - now.getDate() + 1;
     var line = left < 0 ? '<b class="overtxt">' + fmt0(-left) + ' ' + state.cur + ' over</b>' : '<b>' + fmt0(left) + ' ' + state.cur + ' left</b>' + (isCur ? ' · ' + fmt0(left / days) + ' per day for ' + days + (days === 1 ? ' day' : ' days') : '');
     return '<button class="card budget" data-act="budget"><span class="between"><span class="muted small">Budget · ' + MONTHS[state.m] + '</span><span class="muted small">' + Math.round(spent / cap * 100) + '%</span></span>' +
       '<span class="bnum"><b>' + fmt0(spent) + '</b> of ' + fmt0(cap) + ' ' + state.cur + '</span><span class="bar big' + (left < 0 ? ' over' : '') + '"><div style="width:' + Math.min(100, spent / cap * 100) + '%"></div></span>' +
-      '<span class="bline">' + line + '</span><span class="muted small">Work not included' + (np ? ' · counts ' + np + ' pending' : '') + '</span></button>';
+      '<span class="bline">' + line + '</span><span class="muted small">Work and Rent not included' + (np ? ' · counts ' + np + ' pending' : '') + '</span></button>';
   }
 
   // ---------- screens ----------
@@ -323,7 +325,7 @@
   screens['/settings'] = function () {
     var b = cache.budget;
     var h = '<div class="screen tabbed"><h1>Settings</h1>';
-    h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Monthly budget</div><div class="muted small">' + (b ? (num(b.amount) ? fmt0(b.amount) + ' ' + esc(b.currency) + ', Work not included' : 'Not set') : 'Loading…') + '</div></div><button class="chip" data-act="budget"' + (b ? '' : ' disabled') + '>Change</button></div></div>';
+    h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Monthly budget</div><div class="muted small">' + (b ? (num(b.amount) ? fmt0(b.amount) + ' ' + esc(b.currency) + ', Work and Rent not included' : 'Not set') : 'Loading…') + '</div></div><button class="chip" data-act="budget"' + (b ? '' : ' disabled') + '>Change</button></div></div>';
     h += '<div class="card clip"><div class="copyrow"><div class="grow"><div>Private key</div><div class="v">' + (token ? esc(token.slice(0, 6) + '…' + token.slice(-4)) : 'Not set') + '</div></div>' +
       '<button class="chip" data-act="showkey">Change</button></div>' +
       (state.editKey ? '<div class="copyrow"><input class="input" data-newkey placeholder="Paste the new key"><button class="chip" data-act="setkey">Save</button></div>' : '') + '</div>';
@@ -397,8 +399,8 @@
     var b = cache.budget; if (!b) return;
     var lim = b.limits || {};
     modal('<div class="between"><h2>Monthly budget</h2><button class="xbtn" data-close-btn aria-label="Close">' + svg(I.x, 20) + '</button></div>' +
-      '<div class="field"><label>Budget for the month, without Work</label><div class="amtrow"><input class="input" data-amt inputmode="decimal" value="' + (num(b.amount) || '') + '" placeholder="0">' + curSelect(b.currency, 'data-cur') + '</div></div>' +
-      '<div class="field"><label>Limit per category · optional, same currency</label><div class="card clip">' + CATS.filter(function (c) { return c !== 'Work'; }).map(function (c, i) {
+      '<div class="field"><label>Budget for the month, without Work and Rent</label><div class="amtrow"><input class="input" data-amt inputmode="decimal" value="' + (num(b.amount) || '') + '" placeholder="0">' + curSelect(b.currency, 'data-cur') + '</div></div>' +
+      '<div class="field"><label>Limit per category · optional, same currency</label><div class="card clip">' + CATS.filter(inBudget).map(function (c, i) {
         return '<div class="numrow"><label for="lim' + i + '">' + catIcon(c) + esc(c) + '</label><input id="lim' + i + '" data-lim="' + esc(c) + '" inputmode="decimal" placeholder="No limit" value="' + (num(lim[c]) || '') + '"></div>';
       }).join('') + '</div></div><button class="btn" data-ok>Save</button>', function (el) {
         var ok = el.querySelector('[data-ok]');

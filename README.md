@@ -28,7 +28,7 @@ A second app in this repo: personal expense tracker in QAR. Open https://agrobas
 
 - **Period**: pending payments from Apple Pay (change amount, category, split; the last part is calculated for you), **Add extra** for rent, transfers or cash, total and total by category for the month. Work is shown apart and left out of the personal total.
 - **Pending in bulk**: payments from the same shop are grouped; accept all suggestions at once, or swipe right to accept and left to change.
-- **Budget**: monthly budget (Work not included, pending payments counted) with optional limits per category. **QAR / €** switch at the top.
+- **Budget**: monthly budget (Work and Rent not included, pending payments counted) with optional limits per category. **QAR / €** switch at the top.
 - **Month**: calendar with the daily spend; tap a day to see its expenses.
 - **Year**: January–December totals and the year by category.
 - **Apple Pay**: a Shortcuts automation (Transaction trigger) sends each payment with your location and asks for the category; steps in Settings.
